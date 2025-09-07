@@ -1,0 +1,16 @@
+[
+  {
+    "filename": "file1_utf8_processed.txt",
+    "original_filename": "file1_utf8.txt",
+    "content": "пРИВЕТ, МИР! hELLO, WORLD!",
+    "size_bytes": 35,
+    "modified": "2025-09-07T17:03:34.041497"
+  },
+  {
+    "filename": "file2_latin1_processed.txt",
+    "original_filename": "file2_latin1.txt",
+    "content": "cAFÉ NAÏVE RÉSUMÉ",
+    "size_bytes": 21,
+    "modified": "2025-09-07T17:03:34.051962"
+  }
+]

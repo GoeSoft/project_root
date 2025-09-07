@@ -1,0 +1,16 @@
+[
+  {
+    "filename": "file1_utf8_processed.txt",
+    "full_path": "data/processed\\file1_utf8_processed.txt",
+    "size": 35,
+    "created": "2025-09-07T17:03:34.040497",
+    "modified": "2025-09-07T17:03:34.041497"
+  },
+  {
+    "filename": "file2_latin1_processed.txt",
+    "full_path": "data/processed\\file2_latin1_processed.txt",
+    "size": 21,
+    "created": "2025-09-07T17:03:34.051962",
+    "modified": "2025-09-07T17:03:34.051962"
+  }
+]
